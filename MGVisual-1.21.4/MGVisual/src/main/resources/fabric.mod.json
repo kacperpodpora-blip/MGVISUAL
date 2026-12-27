@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "mgvisual",
+  "version": "${version}",
+  "name": "MGVisual",
+  "description": "Konfigurowalny HUD: zbroja, FPS, ping, keystrokes i wiecej. Menu: prawy Shift.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.mg.visuals.MGVisualClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
