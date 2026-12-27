@@ -10,7 +10,7 @@ jobs:
           distribution: temurin
           java-version: 21
       - name: Rozpakuj
-        run: unzip -q MGVisual-1.21.4/MGVisual-v3.zip -d work
+        run: run: unzip -q "$(ls MGVisual-1.21.4/MGVisual-v*.zip | grep -E 'v[0-9]+\.zip$' | sort -V | tail -1)" -d work
       - name: Buduj moda
         working-directory: work/MGVisual
         run: sh ./gradlew build
